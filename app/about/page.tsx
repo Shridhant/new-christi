@@ -4,15 +4,16 @@ import { GraduationCap, Leaf, School } from "lucide-react";
 import { Footer } from "@/components/shared/Footer";
 import { Navbar } from "@/components/shared/Navbar";
 import { PageIntro } from "@/components/shared/PageIntro";
+import { CAMPUS_IMAGE_URL, STUDENTS_IMAGE_URL } from "@/lib/utils";
 
 const VALUES = [
   {
     title: "Our Philosophy",
     body:
-      "At El-Shaddai Academy, our philosophy is to provide a balanced education that nurtures both academic excellence and personal growth, empowering students to become ethical, confident, and well-rounded individuals who contribute positively to society.",
+      "At Christina Memorial School, our philosophy is to provide a balanced education that nurtures both academic excellence and personal growth, empowering students to become ethical, confident, and well-rounded individuals who contribute positively to society.",
   },
   {
-    title: "El-Shaddai's Principle",
+    title: "Our Principle",
     body:
       "Our guiding principle is to foster an environment where students are encouraged to think critically, act responsibly, and develop the skills necessary to lead purposeful and meaningful lives.",
   },
@@ -27,22 +28,22 @@ const HIGHLIGHTS = [
   {
     title: "Our Campus",
     body:
-      "El-Shaddai Academy’s campus offers a peaceful, modern, and vibrant learning environment, equipped with facilities that support academic and extracurricular growth.",
-    image: "https://elshaddaiacademy.org/wp-content/uploads/2024/10/a-21-768x512.jpg",
+      "Christina Memorial School's campus offers a peaceful, modern, and vibrant learning environment equipped with facilities that support academic and extracurricular growth.",
+    image: CAMPUS_IMAGE_URL,
     icon: School,
   },
   {
     title: "Co-Curricular",
     body:
       "Our co-curricular activities help students explore interests, develop new talents, and build leadership and teamwork beyond the classroom.",
-    image: "https://elshaddaiacademy.org/wp-content/uploads/2024/10/a-20-768x512.jpg",
+    image: "/gallery/christina-gallery-1.jpg",
     icon: Leaf,
   },
   {
     title: "Academics",
     body:
       "With a strong focus on academic excellence, our curriculum inspires critical thinking, creativity, and a lifelong love of learning.",
-    image: "https://elshaddaiacademy.org/wp-content/uploads/2024/10/Classroom-Uniform-4-768x512.jpg",
+    image: STUDENTS_IMAGE_URL,
     icon: GraduationCap,
   },
 ];
@@ -56,8 +57,8 @@ export default function AboutPage() {
           eyebrow="About Us"
           title="Know Us Better"
           subtitle="A school built on vision, discipline, and holistic development in Dimapur, Nagaland."
-          image="https://elshaddaiacademy.org/wp-content/uploads/2024/10/a-25-768x1154.jpg"
-          imageAlt="Students on campus at El-Shaddai Academy"
+          image={STUDENTS_IMAGE_URL}
+          imageAlt="Students of Christina Memorial School"
         />
 
         <section className="section-padding section-paper-soft pt-8">
@@ -65,23 +66,18 @@ export default function AboutPage() {
             <div>
               <span className="gold-label">History</span>
               <h2 className="font-display text-[1.9rem] md:text-[2.35rem] font-700" style={{ color: "var(--text-primary)" }}>
-                El-Shaddai Academy's History
+                Christina Memorial School&apos;s Story
               </h2>
               <div className="gold-line mt-4" />
               <div className="mt-6 space-y-5 text-[1.04rem] leading-[1.85]" style={{ color: "var(--text-secondary)" }}>
                 <p>
-                  El-Shaddai Academy was founded in 1996 by the late Mayang Teka Tzudir, a visionary businessman,
-                  with a dream to provide quality education. The journey began when the property of the renowned
-                  Pilgrim School, owned by Mr. Kikon, was sold to Mayang Teka.
+                  Christina Memorial School stands for disciplined learning, strong values, and a steady commitment to helping each student grow with purpose.
                 </p>
                 <p>
-                  The Academy started with 87 students, 5 teachers, and a small support staff. Ms. Durpati Gurung,
-                  our former long-serving administrator, played a crucial role in shaping the school through her
-                  steady work and leadership.
+                  The school environment encourages academic focus while also making space for leadership, creativity, teamwork, and confidence beyond the classroom.
                 </p>
                 <p>
-                  Today, the school is recognized by the Nagaland Board of School Education under registration number
-                  RR/5216/16 and serves over 700 students with 50 dedicated staff members.
+                  Today, the school continues to serve families in Nagaland with a balanced approach to education rooted in character formation and holistic growth.
                 </p>
               </div>
             </div>
@@ -89,8 +85,8 @@ export default function AboutPage() {
             <div className="space-y-5">
               <div className="relative h-[260px] sm:h-[320px] md:h-[360px] rounded-[2rem] overflow-hidden border" style={{ borderColor: "var(--border)" }}>
                 <Image
-                  src="https://elshaddaiacademy.org/wp-content/uploads/2024/10/a-24-768x511.jpg"
-                  alt="Learning environment at El-Shaddai Academy"
+                  src={CAMPUS_IMAGE_URL}
+                  alt="Learning environment at Christina Memorial School"
                   fill
                   className="object-cover"
                 />
@@ -98,9 +94,7 @@ export default function AboutPage() {
               <div className="rounded-[2rem] border p-6" style={{ borderColor: "var(--border)", background: "var(--surface)" }}>
                 <p className="text-xs uppercase tracking-widest" style={{ color: "var(--text-muted)" }}>Vision</p>
                 <p className="mt-3 text-[1.02rem] leading-[1.85] italic" style={{ color: "var(--text-secondary)" }}>
-                  "At El-Shaddai Academy, we are committed to fostering confident, responsible, and ethically aware
-                  individuals. Our vision is to inspire future generations of leaders who are both environmentally and
-                  socially conscious, capable of driving positive change in our society and beyond."
+                  "At Christina Memorial School, we are committed to fostering confident, responsible, and ethically aware individuals. Our vision is to inspire future generations of leaders who are capable of driving positive change in society and beyond."
                 </p>
               </div>
             </div>

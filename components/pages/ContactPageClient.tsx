@@ -33,10 +33,11 @@ export function ContactPageClient() {
                 <div>
                   <p className="text-xs uppercase tracking-widest" style={{ color: "var(--text-muted)" }}>Location</p>
                   <p className="mt-1 text-[1rem] leading-[1.8]" style={{ color: "var(--text-secondary)" }}>
-                    138, Duncan Rd, Duncan Basti, Dimapur, Nagaland 797113
+                    Ao Yimti,<br />
+                    Dimapur, Nagaland 797116
                   </p>
                   <a
-                    href="https://www.google.com/maps/place/El-Shaddai+Academy/@25.912707,93.7054598,17z/data=!3m1!4b1!4m6!3m5!1s0x3745e19b60c00ee3:0x1a5ac8f5f6d42bc7!8m2!3d25.9127022!4d93.7080401!16s%2Fg%2F1tftjkwn?entry=ttu"
+                    href="https://maps.app.goo.gl/J59m45PZf6su7bP77"
                     target="_blank"
                     rel="noreferrer"
                     className="mt-2 inline-block text-sm hover:text-[var(--gold)]"
@@ -53,8 +54,8 @@ export function ContactPageClient() {
                 </div>
                 <div>
                   <p className="text-xs uppercase tracking-widest" style={{ color: "var(--text-muted)" }}>Phone</p>
-                  <a href="tel:+913862355024" className="mt-1 inline-block text-sm" style={{ color: "var(--text-secondary)" }}>
-                    +91 3862 355024
+                  <a href="tel:+919802112122" className="mt-1 inline-block text-sm" style={{ color: "var(--text-secondary)" }}>
+                    +91 9802112122
                   </a>
                 </div>
               </div>
@@ -66,13 +67,13 @@ export function ContactPageClient() {
                 <div>
                   <p className="text-xs uppercase tracking-widest" style={{ color: "var(--text-muted)" }}>Facebook</p>
                   <a
-                    href="https://www.facebook.com/esadmr98/"
+                    href="https://www.facebook.com/"
                     target="_blank"
                     rel="noreferrer"
                     className="mt-1 inline-block text-sm"
                     style={{ color: "var(--text-secondary)" }}
                   >
-                    facebook.com/esadmr98
+                    facebook.com/christinamemorialschool
                   </a>
                 </div>
               </div>

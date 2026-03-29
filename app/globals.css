@@ -1,12 +1,12 @@
-@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Raleway:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
 
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 :root {
-  --font-display: "Poppins", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
-  --font-body: "Raleway", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Inter", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Inter", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
 
   /* Core palette (light) */
   --bg:           #f8fafc;
@@ -45,7 +45,7 @@
   --radius-btn:  9999px;
 
   /* Shadows */
-  --shadow-card: 0 4px 32px rgba(0,0,0,0.35);
+  --shadow-card: 0 3px 10px rgb(0,0,0,0.2);
   --shadow-gold: 0 4px 20px rgba(201,150,58,0.25);
 }
 
@@ -57,7 +57,7 @@ body {
     linear-gradient(180deg, rgba(212,139,63,0.025), rgba(212,139,63,0.01)),
     var(--bg);
   color: var(--text-primary);
-  font-family: var(--font-body), system-ui, -apple-system, "SF Pro Text", sans-serif;
+  font-family: var(--font-body), system-ui, -apple-system, sans-serif;
   line-height: 1.65;
   font-size: var(--text-base);
   -webkit-font-smoothing: antialiased;
@@ -66,7 +66,7 @@ body {
 }
 
 h1, h2, h3, h4 {
-  font-family: var(--font-display), "Times New Roman", serif;
+  font-family: var(--font-display), system-ui, sans-serif;
   line-height: 1.08;
   font-weight: 700;
   letter-spacing: -0.03em;
@@ -140,6 +140,7 @@ img, video { max-width: 100%; }
   background: var(--bg-light);
   border: 1px solid var(--border);
   border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
   transition: border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
 }
 .card-dark:hover {
@@ -163,7 +164,7 @@ img, video { max-width: 100%; }
   border-radius: var(--radius-btn);
   border: 1px solid rgba(30,42,57,0.08);
   cursor: pointer;
-  box-shadow: 0 12px 30px rgba(30,42,57,0.18);
+  box-shadow: var(--shadow-card);
   text-decoration: none;
   white-space: nowrap;
   transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
@@ -171,7 +172,7 @@ img, video { max-width: 100%; }
 .btn-gold:hover {
   background: var(--cta-bg-hover);
   transform: translateY(-2px);
-  box-shadow: 0 16px 34px rgba(30,42,57,0.22);
+  box-shadow: var(--shadow-card);
 }
 
 .btn-outline {

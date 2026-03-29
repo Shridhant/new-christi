@@ -18,7 +18,7 @@ export function SchoolVideos() {
           <BlurFade delay={0.2}>
             <p className="copy-body">
               Explore highlights from school events, classroom moments, and student achievements. These
-              videos capture the energy, discipline, and joy that define El-Shaddai Academy.
+              videos capture the energy, discipline, and joy that define Christina Memorial School.
             </p>
           </BlurFade>
           <BlurFade delay={0.25}>
@@ -38,11 +38,11 @@ export function SchoolVideos() {
             <div className="pt-[56.25%]" />
             <iframe
               className="absolute inset-0 w-full h-full"
-              src="https://www.facebook.com/plugins/video.php?height=315&href=https%3A%2F%2Fwww.facebook.com%2Fesadmr98%2Fvideos%2F414011627485081%2F&show_text=false&width=560&t=0"
+              src="https://www.youtube.com/embed/0UYwjLbg5mY?si=l5gIc5_r8htRb_e3"
               style={{ border: "none" }}
               allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
               allowFullScreen
-              title="El-Shaddai Academy Video"
+              title="Christina Memorial School Video"
             />
           </div>
         </div>

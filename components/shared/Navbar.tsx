@@ -33,23 +33,21 @@ export function Navbar() {
       transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
       className={cn(
         "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
-        scrolled
-          ? "backdrop-blur-md border-b"
-          : "bg-transparent"
+        scrolled ? "backdrop-blur-md border-b" : "bg-transparent"
       )}
       style={scrolled ? { background: "rgba(255,255,255,0.92)", borderColor: "var(--border)" } : undefined}
     >
       <div className="section-x flex items-center justify-between h-16 md:h-[4.5rem] max-w-7xl mx-auto">
         <Link href="/" className="flex items-center gap-3 group">
           <div className="relative w-9 h-9">
-            <Image src={LOGO_URL} alt="El-Shaddai Academy" fill className="object-contain" />
+            <Image src={LOGO_URL} alt="Christina Memorial School" fill className="object-contain" />
           </div>
           <div>
             <span className="font-display font-700 text-base leading-none block" style={{ color: "var(--text-primary)" }}>
-              El-Shaddai
+              Christina Memorial
             </span>
             <span className="text-[10px] leading-none tracking-widest uppercase" style={{ color: "var(--gold)" }}>
-              Academy
+              School
             </span>
           </div>
         </Link>
@@ -103,7 +101,9 @@ export function Navbar() {
                   {l.label}
                 </Link>
               ))}
-              <Link href="/admission" onClick={() => setOpen(false)} className="btn-gold text-sm mt-1">Apply Now</Link>
+              <Link href="/admission" onClick={() => setOpen(false)} className="btn-gold text-sm mt-1">
+                Apply Now
+              </Link>
             </div>
           </motion.div>
         )}

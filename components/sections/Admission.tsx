@@ -2,7 +2,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { BlurFade } from "@/components/ui/blur-fade";
-import { ADMISSION_STEPS } from "@/lib/utils";
+import { ADMISSION_STEPS, STUDENTS_IMAGE_URL } from "@/lib/utils";
 import { ArrowRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -26,8 +26,7 @@ export function Admission() {
           </BlurFade>
           <BlurFade delay={0.2}>
             <p className="copy-lead mb-8">
-              Our Admissions team will guide you through a smooth entry — from registration
-              until your child joins the school — through our clear 4-step process.
+              Our Admissions team will guide you through a smooth entry from registration until your child joins the school through our clear 4-step process.
             </p>
           </BlurFade>
         </div>
@@ -95,8 +94,8 @@ export function Admission() {
             <div className="space-y-4 lg:sticky lg:top-24 lg:pt-1">
               <div className="relative rounded-[2rem] overflow-hidden border h-[260px] sm:h-[300px] lg:h-[320px]" style={{ borderColor: "var(--border)" }}>
                 <Image
-                  src="https://elshaddaiacademy.org/wp-content/uploads/2024/10/a-21-768x512.jpg"
-                  alt="Students at El-Shaddai Academy"
+                  src={STUDENTS_IMAGE_URL}
+                  alt="Students of Christina Memorial School"
                   fill
                   className="object-cover"
                   sizes="(max-width: 1024px) 100vw, 50vw"

@@ -2,6 +2,7 @@ import { Footer } from "@/components/shared/Footer";
 import { Navbar } from "@/components/shared/Navbar";
 import { PageIntro } from "@/components/shared/PageIntro";
 import { ContactPageClient } from "@/components/pages/ContactPageClient";
+import { STUDENTS_IMAGE_URL } from "@/lib/utils";
 
 export default function ContactUsPage() {
   return (
@@ -12,8 +13,8 @@ export default function ContactUsPage() {
           eyebrow="Contact Us"
           title="Get In Touch"
           subtitle="Reach the school for admissions, campus visits, or general enquiries."
-          image="https://elshaddaiacademy.org/wp-content/uploads/2024/10/a-23-768x512.jpg"
-          imageAlt="Students at El-Shaddai Academy"
+          image={STUDENTS_IMAGE_URL}
+          imageAlt="Students of Christina Memorial School"
         />
         <ContactPageClient />
       </main>

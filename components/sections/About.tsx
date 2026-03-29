@@ -2,11 +2,12 @@
 import Image from "next/image";
 import { BlurFade } from "@/components/ui/blur-fade";
 import { motion } from "framer-motion";
+import { CAMPUS_IMAGE_URL, STUDENTS_IMAGE_URL } from "@/lib/utils";
 
 const VALUES = [
   {
     title: "Our Philosophy",
-    body: "At El-Shaddai Academy, our philosophy is to provide a balanced education that nurtures both academic excellence and personal growth, empowering students to become ethical, confident, and well-rounded individuals who contribute positively to society.",
+    body: "At Christina Memorial School, our philosophy is to provide a balanced education that nurtures academic excellence, character, and personal growth so students become confident, responsible, and well-rounded individuals.",
   },
   {
     title: "Our Principle",
@@ -28,7 +29,7 @@ export function About() {
           </BlurFade>
           <BlurFade delay={0.1}>
             <h2 className="font-display font-800 mb-3" style={{ fontSize: "var(--text-2xl)", color: "var(--text-primary)" }}>
-              El-Shaddai Academy&apos;s History
+              Christina Memorial School&apos;s Story
             </h2>
             <div className="gold-line" />
           </BlurFade>
@@ -43,14 +44,14 @@ export function About() {
           <div>
             <BlurFade delay={0.2}>
               <p className="copy-body mb-4">
-                El-Shaddai Academy was founded in 1996 by the late Mayang Teka Tzudir, a visionary businessman, with a dream to provide quality education. The journey began when the property of the renowned Pilgrim School, owned by Mr. Kikon, was sold to Mayang Teka. This marked the humble beginnings of our academy, starting with just 87 students, 5 teachers, and a small support staff. Ms. Durpati Gurung, our former long-serving administrator, played a crucial role in shaping the foundation and growth of the school through her tireless efforts.
+                Christina Memorial School continues to grow as a learning community built on strong values, disciplined teaching, and care for every child. We believe education should shape both intellect and character.
               </p>
               <p className="copy-body mb-6">
-                Over the past two decades, El-Shaddai Academy has grown steadily and earned a strong reputation for excellence. Today, the school is recognized by the Nagaland Board of School Education under registration number RR/5216/16 and is home to over 700 students and 50 dedicated staff members. We pride ourselves on providing a well-rounded education, focusing not only on academic excellence but also on holistic development. Our goal is to nurture each student&apos;s unique talents while equipping them with essential life skills to help them thrive and become self-sufficient.
+                With a focus on academic strength, co-curricular development, and a supportive campus environment, the school works to help students discover their talents and grow with confidence.
               </p>
               <div className="rounded-2xl border px-5 py-4" style={{ borderColor: "var(--border)", background: "rgba(255,255,255,0.88)" }}>
                 <p className="text-[1.02rem] italic leading-[1.85]" style={{ color: "var(--text-secondary)" }}>
-                  &ldquo;At El-Shaddai Academy, we are committed to fostering confident, responsible, and ethically aware individuals. Our vision is to inspire future generations of leaders who are both environmentally and socially conscious, capable of driving positive change in our society and beyond.&rdquo;
+                  &ldquo;At Christina Memorial School, we are committed to fostering confident, responsible, and ethically aware individuals prepared to create a positive impact in their communities.&rdquo;
                 </p>
               </div>
             </BlurFade>
@@ -60,8 +61,8 @@ export function About() {
             <div className="space-y-4 lg:pt-1">
               <div className="relative rounded-[2rem] overflow-hidden border h-[280px] sm:h-[320px] lg:h-[360px]" style={{ borderColor: "var(--border)" }}>
                 <Image
-                  src="https://elshaddaiacademy.org/wp-content/uploads/2024/10/a-25-768x1154.jpg"
-                  alt="Students at El-Shaddai Academy"
+                  src={STUDENTS_IMAGE_URL}
+                  alt="Students of Christina Memorial School"
                   fill
                   className="object-cover"
                 />
@@ -98,8 +99,8 @@ export function About() {
 
                 <div className="relative rounded-2xl overflow-hidden border min-h-[110px]" style={{ borderColor: "var(--border)" }}>
                   <Image
-                    src="https://elshaddaiacademy.org/wp-content/uploads/2024/10/a-24-768x511.jpg"
-                    alt="Science classroom"
+                    src={CAMPUS_IMAGE_URL}
+                    alt="Christina Memorial School campus"
                     fill
                     className="object-cover"
                   />

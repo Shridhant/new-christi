@@ -4,15 +4,14 @@ import { ScrollProgressBar } from "@/components/shared/ScrollProgressBar";
 import { PageLoader } from "@/components/shared/PageLoader";
 
 export const metadata: Metadata = {
-  title: "El-Shaddai Academy | Empowering Future Leaders",
+  title: "Christina Memorial School | Empowering Future Leaders",
   description:
-    "A premier NBSE-recognised school in Dimapur, Nagaland. Founded 1996. Holistic education for over 700 students — academics, sports, and life skills.",
-  keywords: ["El-Shaddai Academy", "school Nagaland", "Dimapur school", "NBSE school", "admission Nagaland"],
+    "A premier school in Nagaland focused on holistic learning, academic growth, and confident future leaders.",
+  keywords: ["Christina Memorial School", "school Nagaland", "Dimapur school", "NBSE school", "admission Nagaland"],
   openGraph: {
-    title: "El-Shaddai Academy | Empowering Future Leaders",
-    description: "Premier NBSE-recognised school in Dimapur, Nagaland.",
+    title: "Christina Memorial School | Empowering Future Leaders",
+    description: "A vibrant school community focused on academic excellence and holistic growth.",
     type: "website",
-    url: "https://elshaddaiacademy.org",
   },
 };
 

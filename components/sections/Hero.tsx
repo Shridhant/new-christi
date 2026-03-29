@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, MapPin } from "lucide-react";
-import { LOGO_URL } from "@/lib/utils";
+import { CAMPUS_IMAGE_URL, LOGO_URL } from "@/lib/utils";
 
 const EASE_EXPO = [0.16, 1, 0.3, 1] as const;
 
@@ -47,7 +47,7 @@ export function Hero() {
               className="mt-7"
             >
               <p className="text-[11px] font-semibold uppercase tracking-[0.26em]" style={{ color: "var(--text-muted)" }}>
-                El-Shaddai Academy
+                Christina Memorial School
               </p>
               <h1
                 className="mt-4 max-w-[10ch] font-display font-800 leading-[0.96] text-[clamp(2.8rem,7vw,4.8rem)]"
@@ -113,11 +113,14 @@ export function Hero() {
           >
             <div className="absolute inset-x-16 top-3 h-16 rounded-full blur-3xl" style={{ background: "rgba(198,138,43,0.08)" }} />
 
-            <div className="relative overflow-hidden rounded-[2.2rem] border p-3 shadow-[0_18px_50px_rgba(24,57,43,0.08)] md:p-3.5" style={{ borderColor: "var(--border)", background: "rgba(251,253,251,0.76)" }}>
+            <div
+              className="relative overflow-hidden rounded-[2.2rem] border p-3 shadow-[0_3px_10px_rgb(0,0,0,0.2)] md:p-3.5"
+              style={{ borderColor: "var(--border)", background: "rgba(251,253,251,0.76)" }}
+            >
               <div className="relative h-[280px] overflow-hidden rounded-[1.7rem] sm:h-[340px] lg:h-[430px]">
                 <Image
-                  src="https://elshaddaiacademy.org/wp-content/uploads/2024/10/a-21-768x512.jpg"
-                  alt="Campus life at El-Shaddai Academy"
+                  src={CAMPUS_IMAGE_URL}
+                  alt="Campus view of Christina Memorial School"
                   fill
                   priority
                   className="object-cover"
@@ -144,7 +147,7 @@ export function Hero() {
                   style={{ borderColor: "var(--border)", background: "rgba(234,240,246,0.92)" }}
                 >
                   <div className="relative h-10 w-10 flex-shrink-0">
-                    <Image src={LOGO_URL} alt="El-Shaddai Academy logo" fill className="object-contain" />
+                    <Image src={LOGO_URL} alt="Christina Memorial School logo" fill className="object-contain" />
                   </div>
                   <div>
                     <p className="text-[11px] font-semibold uppercase tracking-[0.18em]" style={{ color: "var(--text-muted)" }}>

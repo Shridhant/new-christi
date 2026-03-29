@@ -3,7 +3,7 @@ import { BookOpen, CheckCircle2, FileText, Handshake } from "lucide-react";
 import { Footer } from "@/components/shared/Footer";
 import { Navbar } from "@/components/shared/Navbar";
 import { PageIntro } from "@/components/shared/PageIntro";
-import { ADMISSION_STEPS } from "@/lib/utils";
+import { ADMISSION_STEPS, STUDENTS_IMAGE_URL } from "@/lib/utils";
 
 const STEP_ICONS = [FileText, CheckCircle2, BookOpen, Handshake];
 
@@ -16,8 +16,8 @@ export default function AdmissionPage() {
           eyebrow="Admission"
           title="Admission Process"
           subtitle="A clear four-step journey from registration to final offer, with guidance from the admissions team throughout."
-          image="https://elshaddaiacademy.org/wp-content/uploads/2024/10/a-21-768x512.jpg"
-          imageAlt="Students at El-Shaddai Academy"
+          image={STUDENTS_IMAGE_URL}
+          imageAlt="Students of Christina Memorial School"
         />
 
         <section className="section-padding section-paper-soft pt-8">
@@ -25,7 +25,7 @@ export default function AdmissionPage() {
             <div className="rounded-[2rem] border p-6 md:p-7 lg:sticky lg:top-24" style={{ borderColor: "var(--border)", background: "rgba(255,255,255,0.7)" }}>
               <span className="gold-label">Overview</span>
               <h2 className="font-display text-[1.9rem] md:text-[2.35rem] font-700" style={{ color: "var(--text-primary)" }}>
-                El-Shaddai Academy's Admission Process
+                Christina Memorial School&apos;s Admission Process
               </h2>
               <div className="gold-line mt-4" />
               <p className="mt-5 text-[1.02rem] leading-[1.75]" style={{ color: "var(--text-secondary)" }}>
@@ -53,7 +53,7 @@ export default function AdmissionPage() {
                 return (
                   <article
                     key={step.step}
-                    className="relative rounded-[1.6rem] border px-5 py-5 shadow-[0_10px_30px_rgba(30,42,57,0.04)] md:px-6 md:py-6"
+                    className="relative rounded-[1.6rem] border px-5 py-5 shadow-[0_3px_10px_rgb(0,0,0,0.2)] md:px-6 md:py-6"
                     style={{ borderColor: "var(--border)", background: "rgba(255,255,255,0.9)" }}
                   >
                     <div className="pr-2 md:pr-4">

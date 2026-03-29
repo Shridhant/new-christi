@@ -35,7 +35,7 @@ export function Contact() {
           </BlurFade>
           <BlurFade delay={0.1}>
             <h2 className="font-display font-800" style={{ fontSize: "var(--text-2xl)", color: "var(--text-primary)" }}>
-              Contact El-Shaddai Academy
+              Contact Christina Memorial School
             </h2>
             <div className="gold-line mt-3 mx-auto" />
           </BlurFade>
@@ -158,11 +158,11 @@ export function Contact() {
                     <div>
                       <p className="text-xs font-semibold mb-0.5 uppercase tracking-widest" style={{ color: "var(--text-muted)" }}>Address</p>
                       <p className="text-[1rem] leading-[1.8]" style={{ color: "var(--text-secondary)" }}>
-                        138, Duncan Rd, Duncan Basti,<br />
-                        Dimapur, Nagaland 797113
+                        Ao Yimti,<br />
+                        Dimapur, Nagaland 797116
                       </p>
                       <a
-                        href="https://www.google.com/maps/place/El-Shaddai+Academy/@25.912707,93.7054598,17z/data=!3m1!4b1!4m6!3m5!1s0x3745e19b60c00ee3:0x1a5ac8f5f6d42bc7!8m2!3d25.9127022!4d93.7080401!16s%2Fg%2F1tftjkwn?entry=ttu"
+                        href="https://maps.app.goo.gl/J59m45PZf6su7bP77"
                         target="_blank"
                         rel="noreferrer"
                         className="text-xs mt-2 inline-block hover:text-[var(--gold)] transition-colors"
@@ -192,7 +192,7 @@ export function Contact() {
                     </div>
                     <div>
                       <p className="text-xs font-semibold mb-0.5 uppercase tracking-widest" style={{ color: "var(--text-muted)" }}>Social</p>
-                      <a href="https://www.facebook.com/esadmr98/" target="_blank" rel="noreferrer"
+                      <a href="https://www.facebook.com/" target="_blank" rel="noreferrer"
                         className="text-sm hover:text-[var(--gold)] transition-colors"
                         style={{ color: "var(--text-secondary)" }}>
                         facebook.com/esadmr98
@@ -226,7 +226,7 @@ export function Contact() {
               >
                 <div className="text-center">
                   <MapPin className="w-6 h-6 mx-auto mb-1" style={{ color: "var(--gold)" }} />
-                  <p className="text-xs">Duncan Rd, Dimapur, Nagaland</p>
+                  <p className="text-xs">Aoyimti, Dimapur, Nagaland</p>
                 </div>
               </div>
             </div>
