@@ -20,6 +20,9 @@ export function Navbar() {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
 
+  // Use white text only on the home page before the user scrolls
+  const darkHero = pathname === "/" && !scrolled;
+
   useEffect(() => {
     const fn = () => setScrolled(window.scrollY > 30);
     window.addEventListener("scroll", fn, { passive: true });
@@ -31,23 +34,30 @@ export function Navbar() {
       initial={{ y: -72, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
-      className={cn(
-        "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
-        scrolled ? "backdrop-blur-md border-b" : "bg-transparent"
-      )}
-      style={scrolled ? { background: "rgba(255,255,255,0.92)", borderColor: "var(--border)" } : undefined}
+      className="fixed top-0 left-0 right-0 z-50 backdrop-blur-md border-b transition-all duration-500"
+      style={{
+        background: darkHero
+          ? "rgba(4,8,24,0.42)"
+          : "rgba(255,255,255,0.92)",
+        borderColor: darkHero
+          ? "rgba(255,255,255,0.08)"
+          : "var(--border)",
+      }}
     >
       <div className="section-x flex items-center justify-between h-16 md:h-[4.5rem] max-w-7xl mx-auto">
         <Link href="/" className="flex items-center gap-3 group">
-          <div className="relative w-9 h-9">
-            <Image src={LOGO_URL} alt="Christina Memorial School" fill className="object-contain" />
+          <div className="relative w-11 h-11">
+            <Image src={LOGO_URL} alt="Christina Memorial Higher Secondary School" fill className="object-contain" />
           </div>
           <div>
-            <span className="font-display font-700 text-base leading-none block" style={{ color: "var(--text-primary)" }}>
+            <span
+              className="font-display font-700 text-base leading-none block transition-colors duration-300"
+              style={{ color: darkHero ? "#fff" : "var(--text-primary)" }}
+            >
               Christina Memorial
             </span>
-            <span className="text-[10px] leading-none tracking-widest uppercase" style={{ color: "var(--gold)" }}>
-              School
+            <span className="hidden sm:block text-[10px] leading-none tracking-widest uppercase whitespace-nowrap" style={{ color: "var(--gold)" }}>
+              Higher Secondary School
             </span>
           </div>
         </Link>
@@ -58,21 +68,27 @@ export function Navbar() {
               key={l.label}
               href={l.href}
               className="text-sm font-medium transition-colors hover:text-[var(--gold)]"
-              style={{ color: pathname === l.href ? "var(--text-primary)" : "var(--text-secondary)" }}
+              style={{
+                color: darkHero
+                  ? pathname === l.href ? "#fff" : "rgba(255,255,255,0.70)"
+                  : pathname === l.href ? "var(--text-primary)" : "var(--text-secondary)",
+              }}
             >
               {l.label}
             </Link>
           ))}
         </nav>
 
-        <Link href="/admission" className="hidden md:flex btn-gold text-sm py-2 px-4.5">
-          Apply Now
-        </Link>
+        <div className="hidden md:block">
+          <Link href="/admission" className="btn-gold text-sm py-2">
+            Apply Now
+          </Link>
+        </div>
 
         <button
           onClick={() => setOpen((o) => !o)}
           className="md:hidden p-2 rounded-lg"
-          style={{ color: "var(--text-secondary)" }}
+          style={{ color: darkHero ? "rgba(255,255,255,0.80)" : "var(--text-secondary)" }}
           aria-label="Toggle menu"
         >
           {open ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
@@ -87,7 +103,7 @@ export function Navbar() {
             exit={{ height: 0, opacity: 0 }}
             transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
             className="md:hidden overflow-hidden border-t"
-            style={{ background: "var(--bg-light)" }}
+            style={{ background: "var(--bg-light)", borderColor: "var(--border)" }}
           >
             <div className="section-x py-4 flex flex-col gap-3.5">
               {LINKS.map((l) => (
@@ -96,7 +112,9 @@ export function Navbar() {
                   href={l.href}
                   onClick={() => setOpen(false)}
                   className="text-sm font-medium hover:text-[var(--gold)] transition-colors"
-                  style={{ color: pathname === l.href ? "var(--text-primary)" : "var(--text-secondary)" }}
+                  style={{
+                    color: pathname === l.href ? "var(--text-primary)" : "var(--text-secondary)",
+                  }}
                 >
                   {l.label}
                 </Link>

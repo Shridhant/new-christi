@@ -33,8 +33,8 @@ export function ContactPageClient() {
                 <div>
                   <p className="text-xs uppercase tracking-widest" style={{ color: "var(--text-muted)" }}>Location</p>
                   <p className="mt-1 text-[1rem] leading-[1.8]" style={{ color: "var(--text-secondary)" }}>
-                    Ao Yimti,<br />
-                    Dimapur, Nagaland 797116
+                    Aoyimti, Dimapur – 797115<br />
+                    Nagaland, India
                   </p>
                   <a
                     href="https://maps.app.goo.gl/J59m45PZf6su7bP77"
@@ -54,8 +54,20 @@ export function ContactPageClient() {
                 </div>
                 <div>
                   <p className="text-xs uppercase tracking-widest" style={{ color: "var(--text-muted)" }}>Phone</p>
-                  <a href="tel:+919802112122" className="mt-1 inline-block text-sm" style={{ color: "var(--text-secondary)" }}>
-                    +91 9802112122
+                  <a href="tel:+919436211550" className="mt-1 inline-block text-sm" style={{ color: "var(--text-secondary)" }}>
+                    +91 9436211550
+                  </a>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-4">
+                <div className="mt-1 rounded-2xl border p-3" style={{ borderColor: "var(--border-gold)", background: "var(--gold-bg)" }}>
+                  <Mail className="h-4 w-4" style={{ color: "var(--gold)" }} />
+                </div>
+                <div>
+                  <p className="text-xs uppercase tracking-widest" style={{ color: "var(--text-muted)" }}>Email</p>
+                  <a href="mailto:cmhssdimapur@gmail.com" className="mt-1 inline-block text-sm" style={{ color: "var(--text-secondary)" }}>
+                    cmhssdimapur@gmail.com
                   </a>
                 </div>
               </div>
@@ -67,7 +79,7 @@ export function ContactPageClient() {
                 <div>
                   <p className="text-xs uppercase tracking-widest" style={{ color: "var(--text-muted)" }}>Facebook</p>
                   <a
-                    href="https://www.facebook.com/"
+                    href="https://www.facebook.com/christinamemorialschool"
                     target="_blank"
                     rel="noreferrer"
                     className="mt-1 inline-block text-sm"

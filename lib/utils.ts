@@ -7,17 +7,17 @@ export function cn(...inputs: ClassValue[]) {
 
 export const EASE_EXPO = [0.16, 1, 0.3, 1] as const;
 export const EASE_CIRC = [0.76, 0, 0.24, 1] as const;
-export const SCHOOL_NAME = "Christina Memorial School";
+export const SCHOOL_NAME = "Christina Memorial Higher Secondary School";
 export const CAMPUS_IMAGE_URL =
   "https://files.yappe.in/place/full/christina-memorial-hr-sec-school-7731447.webp";
 export const STUDENTS_IMAGE_URL =
   "https://morungexpress.com/sites/default/files/field/image/AWARDEE.jpg";
 
 export const STATS = [
-  { value: 700, suffix: "+", label: "Students Enrolled" },
-  { value: 50, suffix: "+", label: "Dedicated Staff" },
-  { value: 1996, suffix: "", label: "Year Founded" },
-  { value: 28, suffix: "+", label: "Years of Excellence" },
+  { value: 449, suffix: "+", label: "Students Enrolled" },
+  { value: 13, suffix: "+", label: "Dedicated Faculty" },
+  { value: 1998, suffix: "", label: "Year Founded" },
+  { value: 27, suffix: "+", label: "Years of Excellence" },
 ];
 
 export const PILLARS = [
@@ -26,7 +26,7 @@ export const PILLARS = [
     label: "Academics",
     title: "Academic Excellence",
     description:
-      "Christina Memorial School takes pride in delivering high-quality education that nurtures intellectual curiosity, critical thinking, and confidence. Our academic program is designed to challenge and support students while helping them grow into capable, thoughtful learners ready for the future.",
+      "Christina Memorial Higher Secondary School takes pride in delivering high-quality education that nurtures intellectual curiosity, critical thinking, and confidence. Our academic program is designed to challenge and support students while helping them grow into capable, thoughtful learners ready for the future.",
     image: STUDENTS_IMAGE_URL,
     alt: "Students engaged in class",
   },
@@ -35,7 +35,7 @@ export const PILLARS = [
     label: "School Life",
     title: "Vibrant School Life",
     description:
-      "School life at Christina Memorial School is built around a caring and vibrant community where students are encouraged to explore their interests, develop confidence, and grow in character alongside their studies.",
+      "School life at Christina Memorial Higher Secondary School is built around a caring and vibrant community where students are encouraged to explore their interests, develop confidence, and grow in character alongside their studies.",
     image: CAMPUS_IMAGE_URL,
     alt: "School campus and student life",
   },
@@ -44,7 +44,7 @@ export const PILLARS = [
     label: "Sports",
     title: "Sports & Life Skills",
     description:
-      "Sports and co-curricular activities play an important role in student development at Christina Memorial School. Through teamwork, discipline, and participation, students build resilience and life skills that complement classroom learning.",
+      "Sports and co-curricular activities play an important role in student development at Christina Memorial Higher Secondary School. Through teamwork, discipline, and participation, students build resilience and life skills that complement classroom learning.",
     image: STUDENTS_IMAGE_URL,
     alt: "Students participating in activities",
   },
@@ -81,7 +81,7 @@ export const GALLERY_IMAGES = [
   {
     src: "/gallery/christina-gallery-1.jpg",
     full: "/gallery/christina-gallery-1.jpg",
-    alt: "Children at Christina Memorial School during an outdoor activity",
+    alt: "Children at Christina Memorial Higher Secondary School during an outdoor activity",
   },
   {
     src: "/gallery/christina-gallery-2.jpg",

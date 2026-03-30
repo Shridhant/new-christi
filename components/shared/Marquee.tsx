@@ -2,9 +2,9 @@
 import { motion } from "framer-motion";
 
 const ITEMS = [
-  "Academic Excellence", "NBSE Recognised", "Est. 1996",
-  "700+ Students", "50+ Staff", "Holistic Education",
-  "Sports & Athletics", "Co-Curricular Activities", "Dimapur, Nagaland",
+  "Academic Excellence", "NBSE Recognised", "Est. 1998",
+  "449+ Students", "13+ Faculty", "Holistic Education",
+  "Sports & Athletics", "Co-Curricular Activities", "Aoyimti, Dimapur, Nagaland",
 ];
 
 export function MarqueeBanner() {

@@ -13,7 +13,6 @@ function CountUp({ target, suffix, duration = 2000 }: { target: number; suffix: 
     const start = performance.now();
     const tick = (now: number) => {
       const progress = Math.min((now - start) / duration, 1);
-      // ease out quad
       const eased = 1 - (1 - progress) * (1 - progress);
       setVal(Math.round(eased * target));
       if (progress < 1) requestAnimationFrame(tick);
@@ -27,8 +26,8 @@ function CountUp({ target, suffix, duration = 2000 }: { target: number; suffix: 
 export function Stats() {
   return (
     <section
-      className="section-x py-14 border-y"
-      style={{ borderColor: "var(--border)", background: "var(--bg-light)" }}
+      className="section-x py-16"
+      style={{ background: "var(--cta-bg)" }}
     >
       <div className="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8">
         {STATS.map((s, i) => (
@@ -46,7 +45,10 @@ export function Stats() {
             >
               <CountUp target={s.value} suffix={s.suffix} />
             </p>
-            <p className="text-sm font-medium" style={{ color: "var(--text-secondary)" }}>
+            <p
+              className="text-sm font-medium"
+              style={{ color: "rgba(247,242,232,0.65)" }}
+            >
               {s.label}
             </p>
           </motion.div>
